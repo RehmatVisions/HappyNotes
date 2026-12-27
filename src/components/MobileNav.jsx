@@ -1,6 +1,6 @@
 const MobileNav = ({ activeView, setActiveView, notesCount }) => {
   const navItems = [
-    { id: 'dashboard', icon: '📊', label: 'Home' },
+    { id: 'dashboard', icon: '📊', label: 'Home' },\n    { id: 'routine', icon: '🌿', label: 'Routine' },
     { id: 'notes', icon: '📝', label: 'Notes', badge: notesCount },
     { id: 'favorites', icon: '⭐', label: 'Favorites' },
     { id: 'reports', icon: '📈', label: 'Reports' },
