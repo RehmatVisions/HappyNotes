@@ -13,6 +13,7 @@ import FloatingButton from './components/FloatingButton'
 import NotificationCenter from './components/NotificationCenter'
 import ToastContainer from './components/Toast'
 import Footer from './components/Footer'
+import RoutineView from './components/RoutineView'
 
 function App() {
   const [activeView, setActiveView] = useState('dashboard')
@@ -323,6 +324,7 @@ function App() {
 
           <div className="mt-4 md:mt-6">
             {activeView === 'dashboard' && <Dashboard notes={activeNotes} />}
+            {activeView === 'routine' && <RoutineView />}
             {activeView === 'notes' && (
               <NotesView 
                 notes={filteredActiveNotes} 
