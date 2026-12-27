@@ -3,7 +3,8 @@ import logo from '../assets/logo.png'
 
 const Sidebar = memo(({ activeView, setActiveView, collapsed, setCollapsed, notesCount }) => {
   const navItems = [
-    { id: 'dashboard', icon: '📊', label: 'Dashboard', color: 'from-[#a8d8ea] to-[#c7ceea]' },\n    { id: 'routine', icon: '🌿', label: 'My Routine', color: 'from-[#a8e6cf] to-[#dcedc1]' },
+    { id: 'dashboard', icon: '📊', label: 'Dashboard', color: 'from-[#a8d8ea] to-[#c7ceea]' },
+    { id: 'routine', icon: '🌿', label: 'My Routine', color: 'from-[#a8e6cf] to-[#dcedc1]' },
     { id: 'notes', icon: '📝', label: 'All Notes', badge: notesCount, color: 'from-[#ffd4d4] to-[#ffb3ba]' },
     { id: 'favorites', icon: '⭐', label: 'Favorites', color: 'from-[#ffeaa7] to-[#fdcb6e]' },
     { id: 'reports', icon: '📈', label: 'Reports', color: 'from-[#a8e6cf] to-[#dcedc1]' },
